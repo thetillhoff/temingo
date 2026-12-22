@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/thetillhoff/fileIO v1.1.0
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.16.1
 	github.com/yuin/goldmark v1.8.8
 	golang.org/x/net v0.65.0
 	golang.org/x/text v0.45.0
